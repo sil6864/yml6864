@@ -355,136 +355,62 @@ proxies:
   network: tcp
   udp: true
   sni: cloudflare.com
-- name: JP - zhuhai.uk
+- name: TW - zhuhai.uk
   type: anytls
-  server: taiji.lol
-  port: 51299
-  password: 06def026-5c0e-4161-b983-54c1d700964b
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
   udp: true
   skip-cert-verify: true
-- name: BR - zhuhai.uk
-  type: http
-  server: 134.65.17.77
-  port: 443
-  tls: true
-  sni: 134.65.17.77
-  skip-cert-verify: true
-- name: DE - zhuhai.uk
-  type: http
-  server: 167.172.172.190
-  port: 443
-  username: testuser1
-  password: e4b72b531a2d10900519
-  tls: true
-  sni: a7acacbe.acsnet.co
-  skip-cert-verify: true
-- name: US - zhuhai.uk
-  type: http
-  server: 138.199.35.200
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: VN - zhuhai.uk
-  type: socks5
-  server: 103.184.113.164
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: DE - zhuhai.uk 02
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  tls: true
-  sni: sclass-c2.catcat321.com
-  skip-cert-verify: true
-- name: US - zhuhai.uk 02
-  type: http
-  server: 192.34.83.226
-  port: 443
-  tls: true
-  sni: 192.34.83.226
-  skip-cert-verify: true
+- name: CN - zhuhai.uk
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts: null
 - name: TH - zhuhai.uk
   type: socks5
-  server: 45.201.39.74
-  port: 62000
-  username: y2stTQnf
-  password: wj2sNvDu
-- name: GR - zhuhai.uk
+  server: 82.47.154.48
+  port: 42000
+  username: userMGEj
+  password: KsySvCAP
+- name: US - zhuhai.uk
   type: http
-  server: 149.22.85.78
-  port: 443
+  server: 138.199.35.196
+  port: 9002
   tls: true
+  sni: 138.199.35.196
   skip-cert-verify: true
-- name: NL - zhuhai.uk
+- name: TH - zhuhai.uk 02
+  type: socks5
+  server: 151.246.108.70
+  port: 42000
+  username: h87527jJ
+  password: fAgE2jqK
+- name: US - zhuhai.uk 02
+  type: anytls
+  server: noded13.gykisjdcth.top
+  port: 10022
+  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
+  udp: true
+  sni: noded13.gykisjdcth.top
+- name: US - zhuhai.uk 03
   type: http
-  server: 45.11.56.133
-  port: 443
-  tls: true
-  sni: 45.11.56.133
-  skip-cert-verify: true
-- name: DE - zhuhai.uk 03
-  type: http
-  server: 158.173.154.1
+  server: 138.199.35.195
   port: 9002
   username: 'null'
   password: 'null'
   tls: true
-  sni: 158.173.154.1
+  sni: 138.199.35.195
   skip-cert-verify: true
-- name: TH - zhuhai.uk 02
-  type: socks5
-  server: 45.201.36.125
-  port: 62000
-  username: y2stTQnf
-  password: wj2sNvDu
-- name: IL - zhuhai.uk
+- name: US - zhuhai.uk 04
   type: http
-  server: 62.90.77.30
+  server: 38.28.193.188
   port: 443
   tls: true
-  skip-cert-verify: true
-- name: VN - zhuhai.uk 02
-  type: socks5
-  server: 103.184.113.236
-  port: 62000
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: TH - zhuhai.uk 03
-  type: socks5
-  server: 103.14.164.126
-  port: 42000
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: US - zhuhai.uk 03
-  type: http
-  server: 162.244.227.36
-  port: 443
-  tls: true
-  skip-cert-verify: true
-- name: JP - zhuhai.uk 02
-  type: vless
-  server: 139.162.91.209
-  port: 443
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-  reality-opts:
-    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
-    short-id: 83fcd6d1
-- name: JP - zhuhai.uk 03
-  type: http
-  server: fan.587475.xyz
-  port: 443
-  tls: true
-  sni: fan.587475.xyz
   skip-cert-verify: true
 - name: SG - zhuhai.uk
   type: socks5
@@ -492,31 +418,109 @@ proxies:
   port: 62000
   username: usereb7d
   password: c0a34a
-- name: TH - zhuhai.uk 04
-  type: socks5
-  server: 151.246.108.99
-  port: 42000
-  username: h87527jJ
-  password: fAgE2jqK
-- name: JP - zhuhai.uk 04
-  type: socks5
-  server: 103.248.150.166
-  port: 42000
-  username: x0dM1dTw
-  password: ZWCdC3C1
-- name: DE - zhuhai.uk 05
+- name: NL - zhuhai.uk
   type: http
-  server: 158.173.154.5
+  server: 84.17.47.126
   port: 9002
   tls: true
-  sni: 158.173.154.5
   skip-cert-verify: true
-- name: CZ - zhuhai.uk
+- name: DE - zhuhai.uk
   type: http
-  server: 152.233.16.174
-  port: 9443
+  server: 213.109.163.119
+  port: 443
   tls: true
   skip-cert-verify: true
+- name: US - zhuhai.uk 05
+  type: http
+  server: 137.175.22.116
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 06
+  type: anytls
+  server: noded14.gykisjdcth.top
+  port: 10022
+  password: c04f2d81-255f-454f-a27e-d5e671b9a807
+  udp: true
+  sni: noded14.gykisjdcth.top
+- name: US - zhuhai.uk 07
+  type: http
+  server: 138.199.35.218
+  port: 9002
+  tls: true
+  sni: 138.199.35.218
+  skip-cert-verify: true
+- name: DE - zhuhai.uk 02
+  type: vmess
+  server: 64.204.147.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: US - zhuhai.uk 08
+  type: http
+  server: 138.199.35.203
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: DE - zhuhai.uk 03
+  type: http
+  server: 158.173.154.1
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: NL - zhuhai.uk 02
+  type: http
+  server: 84.17.47.124
+  port: 9002
+  tls: true
+  skip-cert-verify: true
+- name: MX - zhuhai.uk
+  type: socks5
+  server: 144.225.47.68
+  port: 42000
+  username: DJy1T0dt
+  password: sZnD8GTz
+- name: ID - zhuhai.uk
+  type: socks5
+  server: 202.155.99.222
+  port: 62000
+  username: gebHTLF6
+  password: APJ7RmY9
+- name: IL - zhuhai.uk
+  type: http
+  server: 62.90.77.30
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: US - zhuhai.uk 09
+  type: http
+  server: 137.175.22.84
+  port: 443
+  tls: true
+  skip-cert-verify: true
+- name: JP - zhuhai.uk
+  type: http
+  server: fan.571589.xyz
+  port: 443
+  username: 'null'
+  password: 'null'
+  tls: true
+- name: DE - zhuhai.uk 04
+  type: vless
+  server: 170.62.194.101
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  flow: xtls-rprx-vision
+  tls: true
+  servername: anytype.io
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
 - name: HK - zhuhai.uk
   type: socks5
   server: 47.242.19.215
@@ -533,37 +537,10 @@ proxies:
   type: socks5
   server: 121.169.46.116
   port: 1090
-- name: DE - zhuhai.uk 01
+  username: VDJjbE0wUWxNMFE2Og==
+- name: BE - zhuhai.uk 01
   type: vless
-  server: 82.153.62.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: CH - zhuhai.uk 01
-  type: vless
-  server: 82.153.233.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: SE - zhuhai.uk 02
-  type: vless
-  server: 151.247.88.25
+  server: 188.191.111.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -1082,35 +1059,34 @@ proxy-groups:
   - '[543] 🇺🇸 美国 | USA 5'
   - '[573] 🇺🇸 美国 | USA 6'
   - '[622] 🇺🇸 美国 | USA 17'
-  - JP - zhuhai.uk
-  - BR - zhuhai.uk
-  - DE - zhuhai.uk
-  - US - zhuhai.uk
-  - VN - zhuhai.uk
-  - DE - zhuhai.uk 02
-  - US - zhuhai.uk 02
+  - TW - zhuhai.uk
+  - CN - zhuhai.uk
   - TH - zhuhai.uk
-  - GR - zhuhai.uk
-  - NL - zhuhai.uk
-  - DE - zhuhai.uk 03
+  - US - zhuhai.uk
   - TH - zhuhai.uk 02
-  - IL - zhuhai.uk
-  - VN - zhuhai.uk 02
-  - TH - zhuhai.uk 03
+  - US - zhuhai.uk 02
   - US - zhuhai.uk 03
-  - JP - zhuhai.uk 02
-  - JP - zhuhai.uk 03
+  - US - zhuhai.uk 04
   - SG - zhuhai.uk
-  - TH - zhuhai.uk 04
-  - JP - zhuhai.uk 04
-  - DE - zhuhai.uk 05
-  - CZ - zhuhai.uk
+  - NL - zhuhai.uk
+  - DE - zhuhai.uk
+  - US - zhuhai.uk 05
+  - US - zhuhai.uk 06
+  - US - zhuhai.uk 07
+  - DE - zhuhai.uk 02
+  - US - zhuhai.uk 08
+  - DE - zhuhai.uk 03
+  - NL - zhuhai.uk 02
+  - MX - zhuhai.uk
+  - ID - zhuhai.uk
+  - IL - zhuhai.uk
+  - US - zhuhai.uk 09
+  - JP - zhuhai.uk
+  - DE - zhuhai.uk 04
   - HK - zhuhai.uk
   - HK - zhuhai.uk 02
   - KR - zhuhai.uk
-  - DE - zhuhai.uk 01
-  - CH - zhuhai.uk 01
-  - SE - zhuhai.uk 02
+  - BE - zhuhai.uk 01
   - '[93] 🇺🇸US-173.244.56.9-0154'
   - '[106] 🇺🇸US-156.146.38.170-0125'
   - '[108] 🇺🇸US-156.146.38.167-0126'
@@ -1200,35 +1176,34 @@ proxy-groups:
   - '[543] 🇺🇸 美国 | USA 5'
   - '[573] 🇺🇸 美国 | USA 6'
   - '[622] 🇺🇸 美国 | USA 17'
-  - JP - zhuhai.uk
-  - BR - zhuhai.uk
-  - DE - zhuhai.uk
-  - US - zhuhai.uk
-  - VN - zhuhai.uk
-  - DE - zhuhai.uk 02
-  - US - zhuhai.uk 02
+  - TW - zhuhai.uk
+  - CN - zhuhai.uk
   - TH - zhuhai.uk
-  - GR - zhuhai.uk
-  - NL - zhuhai.uk
-  - DE - zhuhai.uk 03
+  - US - zhuhai.uk
   - TH - zhuhai.uk 02
-  - IL - zhuhai.uk
-  - VN - zhuhai.uk 02
-  - TH - zhuhai.uk 03
+  - US - zhuhai.uk 02
   - US - zhuhai.uk 03
-  - JP - zhuhai.uk 02
-  - JP - zhuhai.uk 03
+  - US - zhuhai.uk 04
   - SG - zhuhai.uk
-  - TH - zhuhai.uk 04
-  - JP - zhuhai.uk 04
-  - DE - zhuhai.uk 05
-  - CZ - zhuhai.uk
+  - NL - zhuhai.uk
+  - DE - zhuhai.uk
+  - US - zhuhai.uk 05
+  - US - zhuhai.uk 06
+  - US - zhuhai.uk 07
+  - DE - zhuhai.uk 02
+  - US - zhuhai.uk 08
+  - DE - zhuhai.uk 03
+  - NL - zhuhai.uk 02
+  - MX - zhuhai.uk
+  - ID - zhuhai.uk
+  - IL - zhuhai.uk
+  - US - zhuhai.uk 09
+  - JP - zhuhai.uk
+  - DE - zhuhai.uk 04
   - HK - zhuhai.uk
   - HK - zhuhai.uk 02
   - KR - zhuhai.uk
-  - DE - zhuhai.uk 01
-  - CH - zhuhai.uk 01
-  - SE - zhuhai.uk 02
+  - BE - zhuhai.uk 01
   - '[93] 🇺🇸US-173.244.56.9-0154'
   - '[106] 🇺🇸US-156.146.38.170-0125'
   - '[108] 🇺🇸US-156.146.38.167-0126'
